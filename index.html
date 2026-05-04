@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Secure Access</title>
+</head>
+
+<body style="text-align:center; font-family:Arial; padding:50px;">
+
+<h1>🔐 Secure Server Access</h1>
+<p>Click below to access content</p>
+
+<button onclick="start()">Access Secure Data</button>
+
+<script>
+function start() {
+  document.body.innerHTML = "<h2>Connecting to secure server...</h2>";
+
+  setTimeout(() => {
+    document.body.innerHTML = "<h2 style='color:red;'>⚠️ Intercepting Connection...</h2>";
+  }, 1500);
+
+  setTimeout(() => {
+    window.location.href = "hacked.html";
+  }, 3000);
+}
+</script>
+
+</body>
+</html>
